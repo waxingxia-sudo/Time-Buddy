@@ -2,6 +2,20 @@
   box-sizing: border-box;
 }
 
+:root {
+  --el-color-primary: #5b5bd6;
+  --el-color-primary-light-3: #857fe2;
+  --el-color-primary-light-5: #adaaf0;
+  --el-color-primary-light-7: #d5d4f8;
+  --el-color-primary-light-8: #e3e2fa;
+  --el-color-primary-light-9: #f0effc;
+  --el-color-primary-dark-2: #4949ab;
+  --bg-page: #f3f4fa;
+  --radius-lg: 16px;
+  --shadow-card: 0 1px 2px rgba(30, 27, 75, 0.04), 0 8px 24px -12px rgba(30, 27, 75, 0.14);
+  --shadow-card-hover: 0 2px 4px rgba(30, 27, 75, 0.06), 0 16px 32px -12px rgba(30, 27, 75, 0.2);
+}
+
 html,
 body {
   margin: 0;
@@ -10,11 +24,103 @@ body {
 
 body {
   font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
-  background-color: #f5f6fa;
+  background-color: var(--bg-page);
   color: #1e293b;
   -webkit-font-smoothing: antialiased;
 }
 
 #app {
   min-height: 100vh;
+}
+
+/* ---------- 卡片 ---------- */
+.el-card {
+  border-radius: var(--radius-lg);
+  border: none;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+.el-card__header {
+  border-bottom: 1px solid #f1f2f9;
+  padding: 14px 20px;
+}
+.page-card {
+  margin-bottom: 16px;
+}
+
+/* ---------- 按钮 ---------- */
+.el-button {
+  border-radius: 10px;
+  font-weight: 500;
+}
+.el-button--primary {
+  background: linear-gradient(135deg, #6366e8, #5b5bd6);
+  border: none;
+  box-shadow: 0 4px 12px -4px rgba(91, 91, 214, 0.55);
+}
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background: linear-gradient(135deg, #7277ec, #6a6ade);
+}
+.el-button--primary:active {
+  background: linear-gradient(135deg, #5558d6, #4c4cc2);
+}
+
+/* ---------- 输入 ---------- */
+.el-input__wrapper,
+.el-select__wrapper,
+.el-textarea__inner {
+  border-radius: 10px;
+}
+
+/* ---------- 表格 ---------- */
+.el-table {
+  border-radius: 12px;
+  --el-table-header-bg-color: #f8f8fd;
+  --el-table-header-text-color: #64748b;
+  --el-table-row-hover-bg-color: #f5f5fd;
+}
+.el-table th.el-table__cell {
+  font-weight: 600;
+}
+
+/* ---------- 标签 ---------- */
+.el-tag {
+  border-radius: 999px;
+  border: none;
+  font-weight: 500;
+}
+
+/* ---------- 弹窗 / 消息 ---------- */
+.el-dialog {
+  border-radius: var(--radius-lg);
+}
+.el-message {
+  border-radius: 12px;
+  border: none;
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* ---------- 分页 ---------- */
+.el-pagination {
+  --el-pagination-border-radius: 8px;
+}
+.el-pagination .el-pager li {
+  border-radius: 8px;
+}
+
+/* ---------- 滚动条 ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d5d6e4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b9bbd2;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
 }

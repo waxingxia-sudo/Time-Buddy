@@ -8,7 +8,13 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
-@MapperScan("com.timesbuddy.mapper")
+@MapperScan({
+        "com.timesbuddy.user.mapper",
+        "com.timesbuddy.task.mapper",
+        "com.timesbuddy.agent.mapper",
+        "com.timesbuddy.knowledge.mapper",
+        "com.timesbuddy.goal.mapper",
+})
 public class MybatisPlusConfig {
 
     @Bean

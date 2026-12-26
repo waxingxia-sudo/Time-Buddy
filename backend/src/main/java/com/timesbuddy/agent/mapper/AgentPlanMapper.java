@@ -1,0 +1,9 @@
+package com.timesbuddy.agent.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.timesbuddy.agent.entity.AgentPlan;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface AgentPlanMapper extends BaseMapper<AgentPlan> {
+}

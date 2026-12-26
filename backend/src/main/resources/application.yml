@@ -31,3 +31,12 @@ logging:
     name: logs/backend.log
   level:
     com.timesbuddy: debug
+
+app:
+  upload:
+    dir: ./uploads
+  jwt:
+    ttl-hours: 72
+  deepseek:
+    # 密钥只从环境变量 DEEPSEEK_API_KEY 注入，严禁写入本文件提交
+    api-key: ${DEEPSEEK_API_KEY:}

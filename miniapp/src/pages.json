@@ -1,0 +1,97 @@
+{
+  "pages": [
+    {
+      "path": "pages/workbench/workbench",
+      "style": {
+        "navigationBarTitleText": "不鸽计划"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录 / 注册"
+      }
+    },
+    {
+      "path": "pages/guide/guide",
+      "style": {
+        "navigationBarTitleText": "新手指引",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tasks/tasks",
+      "style": {
+        "navigationBarTitleText": "任务与 DDL"
+      }
+    },
+    {
+      "path": "pages/calendar/calendar",
+      "style": {
+        "navigationBarTitleText": "日历"
+      }
+    },
+    {
+      "path": "pages/planning/planning",
+      "style": {
+        "navigationBarTitleText": "AI 规划"
+      }
+    },
+    {
+      "path": "pages/knowledge/knowledge",
+      "style": {
+        "navigationBarTitleText": "知识库"
+      }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "不鸽计划",
+    "navigationBarBackgroundColor": "#5B5BD6",
+    "backgroundColor": "#F5F6FA"
+  },
+  "tabBar": {
+    "color": "#8a8f99",
+    "selectedColor": "#5B5BD6",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/workbench/workbench",
+        "text": "工作台",
+        "iconPath": "static/tab/workbench.png",
+        "selectedIconPath": "static/tab/workbench-on.png"
+      },
+      {
+        "pagePath": "pages/tasks/tasks",
+        "text": "任务",
+        "iconPath": "static/tab/tasks.png",
+        "selectedIconPath": "static/tab/tasks-on.png"
+      },
+      {
+        "pagePath": "pages/calendar/calendar",
+        "text": "日历",
+        "iconPath": "static/tab/calendar.png",
+        "selectedIconPath": "static/tab/calendar-on.png"
+      },
+      {
+        "pagePath": "pages/planning/planning",
+        "text": "规划",
+        "iconPath": "static/tab/planning.png",
+        "selectedIconPath": "static/tab/planning-on.png"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的",
+        "iconPath": "static/tab/mine.png",
+        "selectedIconPath": "static/tab/mine-on.png"
+      }
+    ]
+  }
+}
